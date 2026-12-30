@@ -1,4 +1,22 @@
+# Secrets
 secrets.h
+.env
+server/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+server/venv/
+server/__pycache__/
+
+# Runtime data
+*.db
+hospitals.db
+server/hospitals.db
+
+# Misc
 *.bin
 *.elf
 .vscode/
